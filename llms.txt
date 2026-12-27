@@ -1,0 +1,16 @@
+# TrustXcare Termite Control & Wood Protection Guides
+
+> Practical guides on termite warning signs, BIS IS 6313 pre-construction treatment, wooden furniture care, and independent house protection across Delhi NCR & India. (5 guides, 3,349 words).
+
+## Publisher
+- TrustXcare (formerly Natural Resource Pest Control, founded 2010)
+- Website: https://trustxcare.in
+- Master Library: https://github.com/technosphericcom-pixel/trustxcare-pest-control-guides
+- Area Served: Delhi, Gurugram, Noida, Greater Noida, Ghaziabad, Faridabad
+
+## Guides
+- [Termite Control: Early Warning Signs and Practical Prevention](https://github.com/technosphericcom-pixel/trustxcare-termite-control-guides/blob/main/articles/02-termite-early-warning-signs-indian-homes.md) — Canonical: https://trustxcare.in/blog/signs-of-termite-infestation-in-home — Learn how to spot mud tubes, hollow door frames, damp seepage risk, and swarmer wings before silent termite feeding damages wardrobes and flooring.
+- [Termite Prevention During Property Construction: Understanding BIS IS 6313](https://github.com/technosphericcom-pixel/trustxcare-termite-control-guides/blob/main/articles/16-termite-prevention-during-property-construction-is6313.md) — Canonical: https://trustxcare.in/blog/pre-construction-anti-termite-is-6313-stage-by-stage-guide — Why coordinating anti-termite soil treatment directly with civil excavation, plinth filling, and external apron pours prevents irreversible foundation gaps.
+- [Pest Control Guide for Villas, Bungalows, and Independent Houses](https://github.com/technosphericcom-pixel/trustxcare-termite-control-guides/blob/main/articles/30-pest-control-villas-independent-houses-india.md) — Canonical: https://trustxcare.in/services/termite-control — Independent houses sit directly on soil and surround themselves with lawns, basements, and terraces — requiring a perimeter-first defense strategy.
+- [How to Protect Wooden Furniture, Doors, and Modular Wardrobes from Termites](https://github.com/technosphericcom-pixel/trustxcare-termite-control-guides/blob/main/articles/36-protect-wooden-furniture-wardrobes-from-termites.md) — Canonical: https://trustxcare.in/services/termite-control — Simple inspection and moisture-control habits that extend the life of expensive doors, wardrobes, and modular woodwork in Indian homes.
+- [Annual Pest Prevention Checklist for Property Owners (Quarter by Quarter)](https://github.com/technosphericcom-pixel/trustxcare-termite-control-guides/blob/main/articles/15-annual-pest-prevention-checklist-property-owners.md) — Canonical: https://trustxcare.in/blog/annual-pest-control-contract-benefits — A practical Q1-to-Q4 maintenance calendar helping homeowners, landlords, and small-business owners prevent costly infestations before they peak.

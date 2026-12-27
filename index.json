@@ -1,0 +1,161 @@
+{
+  "repository": "trustxcare-termite-control-guides",
+  "title": "TrustXcare Termite Control & Wood Protection Guides",
+  "description": "Practical guides on termite warning signs, BIS IS 6313 pre-construction treatment, wooden furniture care, and independent house protection across Delhi NCR & India.",
+  "masterLibrary": "https://github.com/technosphericcom-pixel/trustxcare-pest-control-guides",
+  "publisher": {
+    "name": "TrustXcare",
+    "formerName": "Natural Resource Pest Control",
+    "url": "https://trustxcare.in",
+    "foundingYear": "2010",
+    "areaServed": [
+      "Delhi",
+      "Gurugram",
+      "Noida",
+      "Greater Noida",
+      "Ghaziabad",
+      "Faridabad"
+    ],
+    "email": "support@trustxcare.in"
+  },
+  "articleCount": 5,
+  "totalWords": 3349,
+  "infographicCount": 2,
+  "articles": [
+    {
+      "id": "art-02",
+      "order": 1,
+      "file": "articles/02-termite-early-warning-signs-indian-homes.md",
+      "title": "Termite Control: Early Warning Signs and Practical Prevention",
+      "slug": "termite-early-warning-signs-indian-homes",
+      "target_keyword": "early signs of termites at home",
+      "secondary_keywords": [
+        "subterranean termite prevention India",
+        "mud tubes on walls",
+        "hollow wood check"
+      ],
+      "search_intent": "informational",
+      "canonical_url": "https://trustxcare.in/blog/signs-of-termite-infestation-in-home",
+      "excerpt": "Learn how to spot mud tubes, hollow door frames, damp seepage risk, and swarmer wings before silent termite feeding damages wardrobes and flooring.",
+      "word_count": 864,
+      "faq_count": 4,
+      "infographic": "assets/infographics/is-6313-construction-termite-stages.svg",
+      "external_citations": [
+        {
+          "label": "BIS IS 6313 Standards",
+          "url": "https://www.bis.gov.in/",
+          "purpose": "Indian Standard code of practice for anti-termite measures"
+        }
+      ]
+    },
+    {
+      "id": "art-16",
+      "order": 2,
+      "file": "articles/16-termite-prevention-during-property-construction-is6313.md",
+      "title": "Termite Prevention During Property Construction: Understanding BIS IS 6313",
+      "slug": "termite-prevention-during-property-construction-is6313",
+      "target_keyword": "pre-construction termite treatment India",
+      "secondary_keywords": [
+        "BIS IS 6313 Part 2 stages",
+        "soil barrier anti-termite",
+        "reticulation piping India"
+      ],
+      "search_intent": "commercial",
+      "canonical_url": "https://trustxcare.in/blog/pre-construction-anti-termite-is-6313-stage-by-stage-guide",
+      "excerpt": "Why coordinating anti-termite soil treatment directly with civil excavation, plinth filling, and external apron pours prevents irreversible foundation gaps.",
+      "word_count": 730,
+      "faq_count": 4,
+      "infographic": "assets/infographics/is-6313-construction-termite-stages.svg",
+      "external_citations": [
+        {
+          "label": "Bureau of Indian Standards (BIS)",
+          "url": "https://www.bis.gov.in/",
+          "purpose": "Official source for IS 6313 anti-termite codes"
+        },
+        {
+          "label": "CIB&RC Portal",
+          "url": "https://cibrc.gov.in/",
+          "purpose": "Approved termiticide molecules and dilution labels"
+        }
+      ]
+    },
+    {
+      "id": "art-30",
+      "order": 3,
+      "file": "articles/30-pest-control-villas-independent-houses-india.md",
+      "title": "Pest Control Guide for Villas, Bungalows, and Independent Houses",
+      "slug": "pest-control-villas-independent-houses-india",
+      "target_keyword": "pest control for villas India",
+      "secondary_keywords": [
+        "independent house termite prevention",
+        "garden pest control bungalow",
+        "perimeter exclusion"
+      ],
+      "search_intent": "informational",
+      "canonical_url": "https://trustxcare.in/services/termite-control",
+      "excerpt": "Independent houses sit directly on soil and surround themselves with lawns, basements, and terraces — requiring a perimeter-first defense strategy.",
+      "word_count": 523,
+      "faq_count": 4,
+      "infographic": "assets/infographics/ncr-seasonal-pest-calendar.svg",
+      "external_citations": [
+        {
+          "label": "BIS Standards (IS 6313)",
+          "url": "https://www.bis.gov.in/",
+          "purpose": "Anti-termite construction and barrier guidelines"
+        }
+      ]
+    },
+    {
+      "id": "art-36",
+      "order": 4,
+      "file": "articles/36-protect-wooden-furniture-wardrobes-from-termites.md",
+      "title": "How to Protect Wooden Furniture, Doors, and Modular Wardrobes from Termites",
+      "slug": "protect-wooden-furniture-wardrobes-from-termites",
+      "target_keyword": "protect wooden furniture from termites",
+      "secondary_keywords": [
+        "wardrobe termite prevention",
+        "modular kitchen wood care",
+        "moisture seepage termites"
+      ],
+      "search_intent": "informational",
+      "canonical_url": "https://trustxcare.in/services/termite-control",
+      "excerpt": "Simple inspection and moisture-control habits that extend the life of expensive doors, wardrobes, and modular woodwork in Indian homes.",
+      "word_count": 536,
+      "faq_count": 4,
+      "infographic": null,
+      "external_citations": [
+        {
+          "label": "BIS Standards (IS 6313)",
+          "url": "https://www.bis.gov.in/",
+          "purpose": "Structural anti-termite protection guidance"
+        }
+      ]
+    },
+    {
+      "id": "art-15",
+      "order": 5,
+      "file": "articles/15-annual-pest-prevention-checklist-property-owners.md",
+      "title": "Annual Pest Prevention Checklist for Property Owners (Quarter by Quarter)",
+      "slug": "annual-pest-prevention-checklist-property-owners",
+      "target_keyword": "annual pest prevention checklist",
+      "secondary_keywords": [
+        "quarterly home pest maintenance",
+        "AMC vs one-time pest control",
+        "property maintenance calendar India"
+      ],
+      "search_intent": "informational",
+      "canonical_url": "https://trustxcare.in/blog/annual-pest-control-contract-benefits",
+      "excerpt": "A practical Q1-to-Q4 maintenance calendar helping homeowners, landlords, and small-business owners prevent costly infestations before they peak.",
+      "word_count": 696,
+      "faq_count": 4,
+      "infographic": "assets/infographics/ncr-seasonal-pest-calendar.svg",
+      "external_citations": [
+        {
+          "label": "NCVBDC Prevention Resources",
+          "url": "https://ncvbdc.mohfw.gov.in/",
+          "purpose": "Seasonal mosquito prevention calendar alignment"
+        }
+      ]
+    }
+  ]
+}

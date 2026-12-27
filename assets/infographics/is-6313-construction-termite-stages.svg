@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 580" width="1000" height="580">
+  <rect width="1000" height="580" fill="#f7faf8"/>
+  <rect width="1000" height="96" fill="#0c502b"/>
+  <text x="48" y="42" fill="#8be0aa" font-family="system-ui, sans-serif" font-size="13" font-weight="700" letter-spacing="2">CONSTRUCTION REFERENCE • BIS IS 6313 (PART 2)</text>
+  <text x="48" y="74" fill="#ffffff" font-family="system-ui, sans-serif" font-size="27" font-weight="800">Pre-Construction Anti-Termite Barrier Stages</text>
+  <g font-family="system-ui, sans-serif">
+    <rect x="48" y="132" width="196" height="330" rx="14" fill="#ffffff" stroke="#0c502b" stroke-width="2"/>
+    <circle cx="146" cy="178" r="26" fill="#0c502b"/>
+    <text x="146" y="185" text-anchor="middle" fill="#ffffff" font-size="20" font-weight="800">1</text>
+    <text x="146" y="232" text-anchor="middle" fill="#0c502b" font-size="15" font-weight="800">Trench Bottom</text>
+    <text x="146" y="252" text-anchor="middle" fill="#0c502b" font-size="15" font-weight="800">&amp; Sides</text>
+    <text x="68" y="294" fill="#3a4d42" font-size="13">Treat sides and bottom</text>
+    <text x="68" y="314" fill="#3a4d42" font-size="13">of column pits and</text>
+    <text x="68" y="334" fill="#3a4d42" font-size="13">wall trenches before</text>
+    <text x="68" y="354" fill="#3a4d42" font-size="13">masonry/concrete pour.</text>
+
+    <line x1="244" y1="297" x2="278" y2="297" stroke="#0c502b" stroke-width="3"/>
+    <rect x="280" y="132" width="196" height="330" rx="14" fill="#ffffff" stroke="#0c502b" stroke-width="2"/>
+    <circle cx="378" cy="178" r="26" fill="#0c502b"/>
+    <text x="378" y="185" text-anchor="middle" fill="#ffffff" font-size="20" font-weight="800">2</text>
+    <text x="378" y="232" text-anchor="middle" fill="#0c502b" font-size="15" font-weight="800">Refill Earth</text>
+    <text x="378" y="252" text-anchor="middle" fill="#0c502b" font-size="15" font-weight="800">In Contact</text>
+    <text x="300" y="294" fill="#3a4d42" font-size="13">Treat backfill soil</text>
+    <text x="300" y="314" fill="#3a4d42" font-size="13">resting immediately</text>
+    <text x="300" y="334" fill="#3a4d42" font-size="13">against foundation</text>
+    <text x="300" y="354" fill="#3a4d42" font-size="13">walls and plinth beams.</text>
+
+    <line x1="476" y1="297" x2="510" y2="297" stroke="#0c502b" stroke-width="3"/>
+    <rect x="512" y="132" width="196" height="330" rx="14" fill="#ffffff" stroke="#0c502b" stroke-width="2"/>
+    <circle cx="610" cy="178" r="26" fill="#0c502b"/>
+    <text x="610" y="185" text-anchor="middle" fill="#ffffff" font-size="20" font-weight="800">3</text>
+    <text x="610" y="232" text-anchor="middle" fill="#0c502b" font-size="15" font-weight="800">Top Surface of</text>
+    <text x="610" y="252" text-anchor="middle" fill="#0c502b" font-size="15" font-weight="800">Plinth Filling</text>
+    <text x="532" y="294" fill="#3a4d42" font-size="13">Apply horizontal</text>
+    <text x="532" y="314" fill="#3a4d42" font-size="13">chemical soil barrier</text>
+    <text x="532" y="334" fill="#3a4d42" font-size="13">before laying PCC</text>
+    <text x="532" y="354" fill="#3a4d42" font-size="13">sub-floor slab.</text>
+
+    <line x1="708" y1="297" x2="742" y2="297" stroke="#0c502b" stroke-width="3"/>
+    <rect x="744" y="132" width="208" height="330" rx="14" fill="#ffffff" stroke="#0c502b" stroke-width="2"/>
+    <circle cx="848" cy="178" r="26" fill="#0c502b"/>
+    <text x="848" y="185" text-anchor="middle" fill="#ffffff" font-size="20" font-weight="800">4</text>
+    <text x="848" y="232" text-anchor="middle" fill="#0c502b" font-size="15" font-weight="800">External Apron</text>
+    <text x="848" y="252" text-anchor="middle" fill="#0c502b" font-size="15" font-weight="800">&amp; Pipe Conduits</text>
+    <text x="764" y="294" fill="#3a4d42" font-size="13">Treat soil along outer</text>
+    <text x="764" y="314" fill="#3a4d42" font-size="13">perimeter wall apron,</text>
+    <text x="764" y="334" fill="#3a4d42" font-size="13">expansion joints, and</text>
+    <text x="764" y="354" fill="#3a4d42" font-size="13">incoming utility ducts.</text>
+  </g>
+  <rect x="0" y="512" width="1000" height="68" fill="#e8f2ec"/>
+  <text x="48" y="542" fill="#0c502b" font-family="system-ui, sans-serif" font-size="13" font-weight="700">Source: Bureau of Indian Standards (BIS) IS 6313 (Part 2) — verify current revision and CIB&amp;RC label dilution ratios on site.</text>
+  <text x="48" y="562" fill="#4f6458" font-family="system-ui, sans-serif" font-size="12">TrustXcare • https://trustxcare.in/pest-control-services/pre-construction-termite-treatment</text>
+</svg>

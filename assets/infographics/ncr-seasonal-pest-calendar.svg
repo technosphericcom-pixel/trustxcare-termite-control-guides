@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 680" width="1000" height="680">
+  <rect width="1000" height="680" fill="#f6f9f7"/>
+  <rect x="0" y="0" width="1000" height="104" fill="#0c502b"/>
+  <text x="48" y="48" fill="#8be0aa" font-family="system-ui, sans-serif" font-size="14" font-weight="700" letter-spacing="2">TRUSTXCARE EDUCATIONAL GUIDE</text>
+  <text x="48" y="82" fill="#ffffff" font-family="system-ui, sans-serif" font-size="28" font-weight="800">Delhi NCR Seasonal Pest Calendar for Property Owners</text>
+  <g font-family="system-ui, sans-serif">
+    <rect x="40" y="136" width="218" height="440" rx="14" fill="#ffffff" stroke="#cde0d4" stroke-width="2"/>
+    <rect x="40" y="136" width="218" height="54" rx="14" fill="#176b45"/>
+    <rect x="40" y="168" width="218" height="22" fill="#176b45"/>
+    <text x="149" y="170" text-anchor="middle" fill="#ffffff" font-size="16" font-weight="800">JAN – MAR (Winter/Spring)</text>
+    <text x="60" y="228" fill="#0c502b" font-size="14" font-weight="700">Primary Risks:</text>
+    <text x="60" y="254" fill="#2c3e35" font-size="13">• Indoor rodents seeking warmth</text>
+    <text x="60" y="278" fill="#2c3e35" font-size="13">• Termite swarmers (late Mar)</text>
+    <text x="60" y="302" fill="#2c3e35" font-size="13">• Stored pantry beetles</text>
+    <text x="60" y="346" fill="#0c502b" font-size="14" font-weight="700">Recommended Checks:</text>
+    <text x="60" y="372" fill="#2c3e35" font-size="13">• Seal door sweeps &amp; wall gaps</text>
+    <text x="60" y="396" fill="#2c3e35" font-size="13">• Inspect wooden wardrobes</text>
+    <text x="60" y="420" fill="#2c3e35" font-size="13">• Check basement car wiring</text>
+    <text x="60" y="444" fill="#2c3e35" font-size="13">• Store grains in airtight jars</text>
+
+    <rect x="274" y="136" width="218" height="440" rx="14" fill="#ffffff" stroke="#cde0d4" stroke-width="2"/>
+    <rect x="274" y="136" width="218" height="54" rx="14" fill="#2d7a36"/>
+    <rect x="274" y="168" width="218" height="22" fill="#2d7a36"/>
+    <text x="383" y="170" text-anchor="middle" fill="#ffffff" font-size="16" font-weight="800">APR – JUN (Summer/Pre-Monsoon)</text>
+    <text x="294" y="228" fill="#0c502b" font-size="14" font-weight="700">Primary Risks:</text>
+    <text x="294" y="254" fill="#2c3e35" font-size="13">• Kitchen cockroaches &amp; ants</text>
+    <text x="294" y="278" fill="#2c3e35" font-size="13">• Early mosquito breeding</text>
+    <text x="294" y="302" fill="#2c3e35" font-size="13">• AC tray &amp; cooler water pools</text>
+    <text x="294" y="346" fill="#0c502b" font-size="14" font-weight="700">Recommended Checks:</text>
+    <text x="294" y="372" fill="#2c3e35" font-size="13">• Clean desert coolers weekly</text>
+    <text x="294" y="396" fill="#2c3e35" font-size="13">• Fix leaking sink traps</text>
+    <text x="294" y="420" fill="#2c3e35" font-size="13">• Inspect foundation plinth</text>
+    <text x="294" y="444" fill="#2c3e35" font-size="13">• Clear terrace drain covers</text>
+
+    <rect x="508" y="136" width="218" height="440" rx="14" fill="#ffffff" stroke="#cde0d4" stroke-width="2"/>
+    <rect x="508" y="136" width="218" height="54" rx="14" fill="#0b6e4f"/>
+    <rect x="508" y="168" width="218" height="22" fill="#0b6e4f"/>
+    <text x="617" y="170" text-anchor="middle" fill="#ffffff" font-size="16" font-weight="800">JUL – SEP (Monsoon Peak)</text>
+    <text x="528" y="228" fill="#0c502b" font-size="14" font-weight="700">Primary Risks:</text>
+    <text x="528" y="254" fill="#2c3e35" font-size="13">• Aedes &amp; Culex mosquitoes</text>
+    <text x="528" y="278" fill="#2c3e35" font-size="13">• Damp-wall termites &amp; silverfish</text>
+    <text x="528" y="302" fill="#2c3e35" font-size="13">• Drain flies &amp; millipedes</text>
+    <text x="528" y="346" fill="#0c502b" font-size="14" font-weight="700">Recommended Checks:</text>
+    <text x="528" y="372" fill="#2c3e35" font-size="13">• Empty planter trays every 5d</text>
+    <text x="528" y="396" fill="#2c3e35" font-size="13">• Scrub bathroom floor traps</text>
+    <text x="528" y="420" fill="#2c3e35" font-size="13">• Monitor seepage walls</text>
+    <text x="528" y="444" fill="#2c3e35" font-size="13">• Keep overhead tanks sealed</text>
+
+    <rect x="742" y="136" width="218" height="440" rx="14" fill="#ffffff" stroke="#cde0d4" stroke-width="2"/>
+    <rect x="742" y="136" width="218" height="54" rx="14" fill="#184d37"/>
+    <rect x="742" y="168" width="218" height="22" fill="#184d37"/>
+    <text x="851" y="170" text-anchor="middle" fill="#ffffff" font-size="16" font-weight="800">OCT – DEC (Post-Monsoon)</text>
+    <text x="762" y="228" fill="#0c502b" font-size="14" font-weight="700">Primary Risks:</text>
+    <text x="762" y="254" fill="#2c3e35" font-size="13">• Residual dengue transmission</text>
+    <text x="762" y="278" fill="#2c3e35" font-size="13">• Bed bugs (festive travel)</text>
+    <text x="762" y="302" fill="#2c3e35" font-size="13">• Rodents entering warm stores</text>
+    <text x="762" y="346" fill="#0c502b" font-size="14" font-weight="700">Recommended Checks:</text>
+    <text x="762" y="372" fill="#2c3e35" font-size="13">• Inspect luggage after trips</text>
+    <text x="762" y="396" fill="#2c3e35" font-size="13">• Declutter storerooms/lofts</text>
+    <text x="762" y="420" fill="#2c3e35" font-size="13">• Check balcony netting ties</text>
+    <text x="762" y="444" fill="#2c3e35" font-size="13">• Schedule annual IPM review</text>
+  </g>
+  <rect x="0" y="612" width="1000" height="68" fill="#e8f2ec"/>
+  <text x="48" y="642" fill="#0c502b" font-family="system-ui, sans-serif" font-size="13" font-weight="700">Sources: NCVBDC vector-control source reduction guidance; BIS IS 6313 termite prevention principles.</text>
+  <text x="48" y="662" fill="#4f6458" font-family="system-ui, sans-serif" font-size="12">Published by TrustXcare (Est. 2010 as Natural Resource Pest Control) • https://trustxcare.in/guides/seasonal-pest-calendar-delhi-ncr</text>
+</svg>
